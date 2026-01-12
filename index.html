@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Germán Ayala Ruiz">
+    <meta name="description" content="Proyecto de Desarrollo Web">
+    <title>Real Betis Balompie</title>
+    <link rel="icon" type="image/x-icon" href="favicon.png"> </head>
+    
+<body style="background-color: #00874e;"></body>
+    <header style="background-color: #00874e; color: white; padding: 15px">
+        <h1>TIENDA OFICIAL REAL BETIS BALOMPIÉ</h1>
+        <nav>
+            <ul>
+                <li><a href="#tiendas" style="color: white;">Nuestras Tiendas</a></li>
+                <li><a href="#productos" style="color: white;">Productos</a></li>
+                <li><a href="#contacto" style="color: white;">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="inicio">
+        <section>
+            <h2 >Bienvenido a la casa de todos los béticos</h2>
+            <p>Selecciona una de nuestras tiendas físicas para ver <b>horarios, fotos y ubicación exacta:</b></p>
+            <div style=>
+                <a href="cartuja.html"><button style="background-color: #00874e;color:rgb(255, 255, 255)">Tienda La Cartuja</button></a>
+                <a href="centro.html"><button style="background-color: #00874e;color:rgb(255, 255, 255)">Tienda Sevilla Centro</button></a>
+                <a href="dos-hermanas.html"><button style="background-color: #00874e;color:rgb(255, 255, 255)">Tienda Dos Hermanas</button></a>
+                <a href="ecija.html"><button style="background-color: #00874e;color:rgb(255, 255, 255)">Tienda Écija</button></a>
+            </div>
+            <p></p>
+        </section>
+
+        <hr>
+
+        <section id="sedes">
+            <h2 >Nuestras Sedes Oficiales</h2>
+            <table border="10" style="background-color: #014428;color:#c6e7d9">
+                <thead>
+                    <tr>
+                        <th>Tienda</th>
+                        <th>Ciudad/Zona</th>
+                        <th>Estado</th>
+                        <th>Más Info</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Estadio La Cartuja</td>
+                        <td>Sevilla Norte</td>
+                        <td>Abierta</td>
+                        <td><a href="cartuja.html"><button style="background-color: #68897b;color:#c6e7d9">Ver Productos</button></a></td>
+                    </tr>
+                    <tr>
+                        <td>Sierpes</td>
+                        <td>Sevilla Centro</td>
+                        <td>Abierta</td>
+                        <td><a href="centro.html"><button style="background-color: #68897b;color:#c6e7d9">Ver Productos</button></a></td>
+                    </tr>
+                    <tr>
+                        <td>C.C. N4</td>
+                        <td>Écija</td>
+                        <td>Abierta</td>
+                        <td><a href="ecija.html"><button style="background-color: #68897b;color:#c6e7d9">Ver Productos</button></a></td>
+                    </tr>
+                    <tr>
+                        <td>C.C. Way</td>
+                        <td>Dos Hermanas</td>
+                        <td>Apertura 2026</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <img src="https://thumb2.besoccerapps.com/rbetis/img_news/54/54997.jpg" width="453" height="auto">
+
+        </section>
+
+        <hr>
+
+        <section id="fichajes">
+            <h2>Ultimos Fichajes y Renovaciones</h2>
+            <img src="https://thumb2.besoccerapps.com/rbetis/img_news/54/54914.jpg" width="300" height="auto">
+            <img src="https://thumb2.besoccerapps.com/rbetis/img_news/52/52644.jpg" width="300" height="auto">
+            <img src="https://thumb2.besoccerapps.com/rbetis/img_news/46/46907.jpg" width="300" height="auto">
+            <img src="https://thumb2.besoccerapps.com/rbetis/img_news/50/50224.jpg" width="300" height="auto">
+
+        <hr>
+
+        <section id="contacto">
+            <h2>Solicitud de Información</h2>
+            <p>(Este formulario es exclusivo de contacto con tienda)</p>
+            <form>
+                <label for="nombre"><b>Nombre completo:</b></label><br>
+                <input type="text" id="nombre" name="nombre" required><br><br>
+
+                <label for="correo"><b>Correo electrónico:</b></label><br>
+                <input type="email" id="correo" name="correo" required><br><br>
+
+                <label><b>Interés principal:</b></label><br>
+                <input type="radio" id="info" name="tipo" value="informacion"> Información<br>
+                <input type="radio" id="compra" name="tipo" value="compra"> Compra<br><br>
+
+                <label for="tienda"><b>Tienda de referencia:</b></label><br>
+                <select id="tienda" name="tienda">
+                    <option value="cartuja">La Cartuja</option>
+                    <option value="centro">Sevilla Centro</option>
+                    <option value="doshermanas">Dos Hermanas</option>
+                    <option value="ecija">Écija</option>
+                </select><br><br>
+
+                <button type="submit">Enviar Solicitud</button>
+            </form>
+        </section>
+        <p>
+    </main>
+
+    <footer style="background-color: #00874e; color: white; text-align: center; padding: 20px;">
+        <img src="https://upload.wikimedia.org/wikipedia/an/f/f1/Real_Betis.png" width="50" height="auto">
+        <h2><i>Real Betis Balompié</i></h2>
+        <address>Estadio Olimpico de La Cartuja, Sevilla (Sede Temporal) | <a href="mailto:info@realbetis.es">info@realbetis.es</a></address>
+        <p>© 2025 Proyecto de Desarrollo Web - Todos los derechos reservados al Real Betis Balompié</p>
+    </footer>
